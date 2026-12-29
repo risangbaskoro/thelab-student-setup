@@ -5,6 +5,10 @@
 @@||thelab.id^
 @@||thelabindonesia.my.id^
 
+# Learning materials
+@@||w3schools.com^
+@@||programiz.com^
+
 # URL Shortener
 @@||bit.ly^
 @@||bitly.com^
@@ -20,3 +24,10 @@
 @@||lh3.googleusercontent.com^
 @@||apis.google.com^
 
+# GitHub
+@@||github.com^
+@@||githubusercontent.com^
+
+# Utils
+@@||copy-paste.online^
+@@||cloudflare.com^
