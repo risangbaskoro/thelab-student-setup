@@ -1,0 +1,22 @@
+# BLOCK ALL
+||*^
+
+# The Lab
+@@||thelab.id^
+@@||thelabindonesia.my.id^
+
+# URL Shortener
+@@||bit.ly^
+@@||bitly.com^
+@@||tinyurl.com^
+
+# Google Services
+@@||docs.google.com^
+@@||drive.google.com^
+@@||accounts.google.com^
+@@||ssl.gstatic.com^
+@@||fonts.gstatic.com^
+@@||fonts.googleapis.com^
+@@||lh3.googleusercontent.com^
+@@||apis.google.com^
+
